@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "deveote-skills",
+  "description": "Deveote's collection of opinionated Claude Code skills for frontend engineering and project workflows.",
+  "owner": {
+    "name": "Deveote"
+  },
+  "plugins": [
+    {
+      "name": "deveote-frontend",
+      "description": "Opinionated frontend engineering standards for Next.js / React / TypeScript projects — Tailwind v4, Huge Icons, 350-line file limit, shadcn/ui conventions, responsive patterns.",
+      "category": "engineering",
+      "source": "./plugins/deveote-frontend"
+    }
+  ]
+}
