@@ -1,0 +1,17 @@
+{
+  "name": "deveote-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deveote's collection of Claude Code skills, distributed as a plugin marketplace and an npx installer.",
+  "bin": {
+    "skills": "bin/skills.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deveote/skills.git"
+  },
+  "license": "UNLICENSED"
+}
