@@ -24,17 +24,9 @@ npx github:deveote/skills list
 
 This prints every skill currently published in this repository.
 
-## Authentication
+## Who can install
 
-This repository is **private**. To install, you need:
-
-1. Membership in the Deveote GitHub org, or explicit access to this repo.
-2. Local git auth on your machine. Either:
-   - **`gh auth login`** (recommended), which configures git to use your GitHub credentials, or
-   - An SSH key on your GitHub account, or
-   - A Personal Access Token in your git credential helper.
-
-If `npx github:deveote/skills` fails with an authentication error, run `gh auth login` first and try again.
+This repository is public. Anyone with `node` and `git` on their machine can install skills from it. No GitHub account, org membership, or auth setup is required.
 
 ## Updating an installed skill
 
@@ -66,8 +58,6 @@ This repo also functions as a Claude Code plugin marketplace. If you prefer that
 claude plugin marketplace add deveote/skills
 claude plugin install <skill-name>@deveote-skills
 ```
-
-The same authentication requirements apply.
 
 ## Repository layout
 
