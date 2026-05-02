@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "deveote-frontend",
-      "description": "Opinionated frontend engineering standards for Next.js / React / TypeScript projects — Tailwind v4, Huge Icons, 350-line file limit, shadcn/ui conventions, responsive patterns.",
+      "description": "Opinionated frontend engineering standards for Next.js / React / TypeScript projects: Tailwind v4, Huge Icons, 350-line file limit, shadcn/ui conventions, responsive patterns.",
       "category": "engineering",
       "source": "./plugins/deveote-frontend"
     }
