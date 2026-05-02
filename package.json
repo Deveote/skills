@@ -6,6 +6,11 @@
   "bin": {
     "skills": "bin/skills.js"
   },
+  "files": [
+    "bin",
+    "plugins",
+    ".claude-plugin"
+  ],
   "engines": {
     "node": ">=18"
   },
