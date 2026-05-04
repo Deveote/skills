@@ -11,6 +11,12 @@
       "description": "Opinionated frontend engineering standards for Next.js / React / TypeScript projects: Tailwind v4, Huge Icons, 350-line file limit, shadcn/ui conventions, responsive patterns.",
       "category": "engineering",
       "source": "./plugins/deveote-frontend"
+    },
+    {
+      "name": "deveote-backend",
+      "description": "Opinionated NestJS backend standards for deveote-be: module structure, Prisma conventions, guard/auth patterns, DTO rules, event system, BullMQ, Swagger, and coding constraints.",
+      "category": "engineering",
+      "source": "./plugins/deveote-backend"
     }
   ]
 }
