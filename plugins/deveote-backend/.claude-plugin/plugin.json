@@ -1,0 +1,8 @@
+{
+  "name": "deveote-backend",
+  "version": "1.0.0",
+  "description": "Opinionated NestJS backend standards for deveote-be: module structure, Prisma conventions, guard/auth patterns, DTO rules, event system, BullMQ, Swagger, and coding constraints.",
+  "author": {
+    "name": "Deveote"
+  }
+}
